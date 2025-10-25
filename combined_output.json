@@ -1,0 +1,172 @@
+[
+  {
+    "ReportID": "Report_1",
+    "Clinical Terms": [
+      "Colon Polyps",
+      "Polyps",
+      "Internal Hemorrhoids",
+      "Hemorrhoids",
+      "Diverticulosis",
+      "Colonoscopy",
+      "Endoscopy",
+      "Melanosis Coli"
+    ],
+    "Anatomical Locations": [
+      "Colon",
+      "Rectum",
+      "Cecum"
+    ],
+    "Diagnosis": [
+      "Polyps",
+      "Hemorrhoids",
+      "Diverticulosis",
+      "Melanosis Coli"
+    ],
+    "Procedures": [
+      "Colonoscopy",
+      "Endoscopy",
+      "Rectal Exam"
+    ],
+    "ICD-10": [
+      "Z86.0100",
+      "K64.8",
+      "K57.90"
+    ],
+    "CPT": [
+      "45378"
+    ],
+    "HCPCS": [
+      "J3490",
+      "A4216"
+    ],
+    "Modifiers": [
+      "90",
+      "82"
+    ]
+  },
+  {
+    "ReportID": "Report_2",
+    "Clinical Terms": [
+      "Cancer",
+      "Colonoscopy",
+      "Hemorrhoids",
+      "Polyps",
+      "Cold Snare"
+    ],
+    "Anatomical Locations": [
+      "Colon",
+      "Rectum",
+      "Sigmoid Colon",
+      "Descending Colon",
+      "Transverse Colon",
+      "Hepatic Flexure",
+      "Ascending Colon",
+      "Cecum",
+      "Terminal Ileum",
+      "Ileum"
+    ],
+    "Diagnosis": [
+      "Cancer",
+      "Hemorrhoids",
+      "Polyps"
+    ],
+    "Procedures": [
+      "Colonoscopy",
+      "Cold Snare"
+    ],
+    "ICD-10": [
+      "Z12.11",
+      "K64.9"
+    ],
+    "CPT": [
+      "45385"
+    ],
+    "HCPCS": [],
+    "Modifiers": []
+  },
+  {
+    "ReportID": "Report_3",
+    "Clinical Terms": [
+      "Colonoscopy",
+      "Rectal Bleeding",
+      "Bleeding",
+      "Ulcer",
+      "Hemorrhoids",
+      "Hemorrhage",
+      "Perforation",
+      "Proctitis",
+      "Internal Hemorrhoids",
+      "Biopsy"
+    ],
+    "Anatomical Locations": [
+      "Anus",
+      "Rectum",
+      "Cecum",
+      "Colon"
+    ],
+    "Diagnosis": [
+      "Rectal Bleeding",
+      "Bleeding",
+      "Ulcer",
+      "Hemorrhoids",
+      "Proctitis"
+    ],
+    "Procedures": [
+      "Colonoscopy",
+      "Biopsy"
+    ],
+    "ICD-10": [
+      "K62.6",
+      "K64.8",
+      "K62.5"
+    ],
+    "CPT": [
+      "45380"
+    ],
+    "HCPCS": [],
+    "Modifiers": []
+  },
+  {
+    "ReportID": "Report_4",
+    "Clinical Terms": [
+      "Abdominal Pain",
+      "Gastritis",
+      "Egd",
+      "Biopsy",
+      "Endoscopy",
+      "Barrett'S Esophagus",
+      "Inflammation"
+    ],
+    "Anatomical Locations": [
+      "Esophagus",
+      "Stomach",
+      "Duodenum"
+    ],
+    "Diagnosis": [
+      "Abdominal Pain",
+      "Gastritis",
+      "Barrett'S Esophagus",
+      "Inflammation"
+    ],
+    "Procedures": [
+      "Egd",
+      "Biopsy",
+      "Endoscopy",
+      "Egd With Biopsy"
+    ],
+    "ICD-10": [
+      "R07.89",
+      "R10.11",
+      "K29.70"
+    ],
+    "CPT": [
+      "43239"
+    ],
+    "HCPCS": [
+      "J3490"
+    ],
+    "Modifiers": [
+      "55"
+    ]
+  }
+]
